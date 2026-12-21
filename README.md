@@ -9,6 +9,12 @@ Side-project builder who enjoys Rust, C reverse engineering, and building small 
 - React and Node.js
 - Markdown and technical writing
 
+## 3D printing
+
+I design and publish 3D-printable models as **DeltaPrints**.
+
+[![Featured 3D Prints on MakerWorld](https://img.shields.io/badge/Featured%203D%20Prints-DeltaPrints%20on%20MakerWorld-00AE42?style=for-the-badge)](https://makerworld.com/en/@DeltaPrints/upload)
+
 ## Tech stack
 
 <p>
