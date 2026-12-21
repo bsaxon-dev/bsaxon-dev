@@ -9,18 +9,11 @@ Side-project builder who enjoys Rust, C reverse engineering, and building small 
 - React and Node.js
 - Markdown and technical writing
 
-## 3D printing - DeltaPrints on MakerWorld
+## 3D printing
 
-I design and publish 3D-printable models under the name **DeltaPrints**, mostly for a Bambu Lab P2S.
+I design and publish 3D-printable models as **DeltaPrints**.
 
-[![MakerWorld: DeltaPrints](https://img.shields.io/badge/MakerWorld-DeltaPrints-00AE42?style=for-the-badge)](https://makerworld.com/en/@DeltaPrints/upload)
-
-**Featured: Powerlifting PR Display (modular 2-tier rack, optional 3rd tier)**
-A desk-sized "Personal Records" board with pinned modular tiers and swappable colored plates.
-
-<a href="https://makerworld.com/en/@DeltaPrints/upload"><img src="assets/pr-display-front.png" alt="Powerlifting PR display, 2-tier and 3-tier" width="600"></a>
-
-[Browse all my models on MakerWorld](https://makerworld.com/en/@DeltaPrints/upload)
+[![Featured 3D Prints on MakerWorld](https://img.shields.io/badge/Featured%203D%20Prints-DeltaPrints%20on%20MakerWorld-00AE42?style=for-the-badge)](https://makerworld.com/en/@DeltaPrints/upload)
 
 ## Tech stack
 
