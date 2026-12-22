@@ -13,7 +13,7 @@ Side-project builder who enjoys Rust, C reverse engineering, and building small 
 
 I design and publish 3D-printable models as **DeltaPrints**.
 
-[![](https://img.shields.io/badge/Featured%203D%20Prints-DeltaPrints%20on%20MakerWorld-00AE42?style=for-the-badge)](https://makerworld.com/en/@DeltaPrints/upload)
+[![Featured 3D Prints on Makerworld](https://img.shields.io/badge/Featured%203D%20Prints-DeltaPrints%20on%20MakerWorld-00AE42?style=for-the-badge)](https://makerworld.com/en/@DeltaPrints/upload)
 
 ## Tech stack
 
