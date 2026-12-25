@@ -1,6 +1,6 @@
 # Hi, I'm Blake Saxon
 
-Side-project builder who enjoys Rust, C reverse engineering, and building small tools with the web stack. Learning in public.
+Side-project tinkerer who enjoys Python, reverse engineering, and building small tools with the web stack. Learning in public.
 
 ## Currently working on / learning
 
