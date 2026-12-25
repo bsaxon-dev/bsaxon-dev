@@ -18,6 +18,6 @@ I design and publish 3D-printable models as **DeltaPrints**.
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,jquery" alt="Python, JavaScript, jQuery" />
+  <img src="https://skillicons.dev/icons?i=py,js,jquery,html,bash,powershell,docker,raspberrypi" alt="Python, JavaScript, jQuery, HTML, Bash, PowerShell, Docker, Raspberry Pi" />
   <img src="https://www.gstatic.com/images/branding/product/2x/apps_script_48dp.png" height="48" alt="Google Apps Script" title="Google Apps Script" />
 </p>
