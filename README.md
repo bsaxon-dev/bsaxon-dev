@@ -1,6 +1,6 @@
 # Hi, I'm Blake Saxon
 
-Side-project tinkerer who enjoys Python, reverse engineering, and building small tools with the web stack. Learning in public.
+Sr. Solutions Engineer focused on systems integration, ITSM and AI enablement. I build automation and web tools in Python and JavaScript.
 
 ## Currently working on / learning
 
