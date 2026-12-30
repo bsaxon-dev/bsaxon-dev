@@ -7,7 +7,7 @@ Sr. Solutions Engineer focused on systems integration, ITSM and AI enablement. I
 - Python
 - TypeScript and JavaScript
 - React and Node.js
-- Markdown and technical writing
+- Markdown and skill optimization in Claude.ai
 
 ## 3D printing
 
